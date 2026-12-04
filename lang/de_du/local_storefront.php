@@ -10,7 +10,6 @@
 
 // Copyright (C) 2026 Andreas Giesen. Use and modification under LICENSE.md.
 defined('MOODLE_INTERNAL') || die();
-
 $string['coursemappingnopermission'] = 'Du darfst die Einschreibemethoden dieses Kurses nicht konfigurieren.';
 $string['coursemissing'] = 'Wähle einen verfügbaren Moodle-Kurs.';
 $string['courseroleinvalid'] = 'Wähle eine Rolle, die über diese Einschreibemethode im Kurs zugewiesen werden darf.';
@@ -40,20 +39,17 @@ $string['invalidoffer'] = 'Gib einen gültigen positiven Preis, eine Währung un
 $string['badgecolor_help'] = 'Verwende einen sechsstelligen HEX-Wert oder eine unterstützte OKLCH-Farbe. Ein ungültiger Wert verwendet den neutralen Standard.';
 $string['storevisibility_help'] = 'Wähle, wer den Katalog ansehen darf. Vor der Zahlung müssen Käufer/innen angemeldet sein. Eigene Bestellungen und Kurszugänge bleiben auf das zugehörige Konto beschränkt.';
 $string['paymentaccount_help'] = 'Wähle ein aktiviertes Konto aus den Moodle-Zahlungskonten. Richte sein Gateway ein und prüfe dessen Sandbox vor der Annahme von Zahlungen.';
-$string['cartempty'] = 'Dein Warenkorb ist leer.';
-$string['selectionchanged'] = 'Deine Auswahl oder ihr Preis hat sich geändert. Prüfe Warenkorb und Bestellübersicht erneut.';
-$string['selectionexpired'] = 'Dieser Auswahllink ist abgelaufen oder wurde bereits verwendet. Wähle deine Kurse erneut im Katalog.';
-$string['selectionunavailable'] = 'Ein ausgewähltes Angebot ist derzeit nicht verfügbar. Entferne es vor der Bestellung.';
-$string['coursefulfilmentunavailable'] = 'Der Kurszugang ist derzeit nicht verfügbar. Bitte wende dich an die Shop-Verwaltung.';
+$string['selectionchanged'] = 'Deine Auswahl oder ein Angebot hat sich geändert. Prüfe die aktuelle Übersicht und bestätige deine Auswahl erneut.';
+$string['selectionexpired'] = 'Diese Auswahl kann nicht wiederhergestellt werden. Prüfe deinen Warenkorb und wähle fehlende Produkte erneut aus.';
+$string['selectionunavailable'] = 'Ein ausgewähltes Produkt oder Angebot ist derzeit nicht verfügbar. Entferne es aus deiner Auswahl oder wähle eine Alternative.';
+$string['coursefulfilmentunavailable'] = 'Der Kurszugang kann derzeit nicht bereitgestellt werden. Bitte wende dich an die Shop-Verwaltung und nenne, falls vorhanden, deine Bestellreferenz.';
 $string['noproducts'] = 'Keine Kurse passen zu deiner Auswahl.';
-$string['checkoutmixedcurrency'] = 'Verwende für alle Produkte einer Bestellung dieselbe Währung.';
 $string['deliverypending'] = 'Die Zahlung ist erfasst. Die Kursauslieferung wartet oder benötigt einen weiteren Versuch. Du kannst sie hier wiederholen; wende dich an die Shop-Verwaltung, falls der Zugang weiter fehlt.';
 $string['legaldocumentlimit'] = 'Du kannst bis zu zwei Rechtstexte anlegen. Ergänze eine Sprachfassung oder Revision eines bestehenden Dokuments.';
 $string['distributionmismatch'] = 'Diese Installation kann dieses Paket nicht verwenden. Stelle vor dem Fortsetzen das zur installierten Ausgabe passende Paket wieder her.';
 $string['orderreadysubject'] = 'Dein Kurszugang ist bereit';
 $string['orderreadybody'] = '<p>Deine Bestellung {order_reference} ist bereit.</p><p><a href="{manage_url}">Käufe und Kurszugänge ansehen</a></p>';
 $string['mailplaceholders'] = 'Verwende {order_reference} für die Bestellkennung und {manage_url} für „Meine Käufe“. Der Inhalt wird beim Vormerken gespeichert; spätere Änderungen gelten für neue Nachrichten.';
-
 $string['adminhelp_shopping_article'] = '<p>Der Katalog aktualisiert sich bei der Eingabe und bei Filteränderungen. Ohne JavaScript übernimmst du deine Auswahl mit „Suchen“.</p><p>Bild und Titel führen zu den Produktdetails. Ein einzelnes Angebot legst du direkt in den Warenkorb. Bei mehreren Preisen führt „Angebot wählen“ zur Auswahl. Ein anderes Angebot für dasselbe Produkt ersetzt die Auswahl im Warenkorb. Ein Produkt kann mehrere Kurse enthalten.</p><p>Melde dich vor der Bestellung an. Die Zahlung erfolgt über die von den Betreiber/innen eingerichteten Gateways. Bewahre die Bestellkennung für Rückfragen auf. Offene Zahlungen findest du unter „Meine Käufe“.</p><p>Das Warenkorb-Icon neben dem Nutzermenü öffnet die Seitenleiste mit deiner Auswahl und den Gesamtbeträgen. Dort kannst du Positionen entfernen oder zum vollständigen Warenkorb und zur Kasse wechseln. Ohne JavaScript öffnet das Icon die Warenkorbseite.</p>';
 $string['adminhelp_purchases_article'] = '<p>„Meine Käufe“ zeigt deine eigenen Bestellungen mit getrenntem Zahlungs- und Auslieferungsstatus. Auf eine erfasste Zahlung kann noch eine ausstehende Kursauslieferung folgen. „Kursauslieferung wiederholen“ verwendet die erfasste Zahlung und bucht nicht erneut ab.</p><p>Jeder Kurskauf behält seinen ursprünglichen Zeitraum. Andere aktive Käufe können deinen Zugang nach dem Ende eines Kaufs erhalten. Wende dich bei Erstattungen oder Streitfällen an die Shop-Verwaltung.</p>';
 $string['adminhelp_legal_article'] = '<p>Bis zu zwei frei benennbare Dokumente können Sprachfassungen und Revisionen enthalten. Ein bearbeiteter Entwurf lässt die veröffentlichte Fassung bestehen, bis du den neuen Stand veröffentlichst.</p><p>Die Dokumenteinstellungen legen Sichtbarkeit, Standardsprache und erforderliche Bestätigung an der Kasse fest. Die Bestellung hält die angezeigte Fassung und eine geforderte Bestätigung fest. Frühere Nachweise bleiben erhalten. Leser/innen können die Dokumentsprache unabhängig von der Moodle-Oberfläche wählen.</p>';
@@ -71,6 +67,4 @@ $string['cartupdatefailed'] = 'Der Warenkorb konnte nicht aktualisiert werden. B
 $string['moodlepaymentnoaccounts'] = 'Lege unter „Website-Administration“ → „Zahlungen“ → „Zahlungskonten“ ein aktives Moodle-Zahlungskonto an und wähle es anschließend hier aus.';
 $string['paymentaccountrequired'] = 'Wähle ein aktives Moodle-Zahlungskonto aus.';
 $string['updateinfo_choice'] = 'Kontrolliere vor dem Fortfahren die Paketquelle und Moodles Prüfergebnisse. Mit „{$a}“ unten kannst du abbrechen.';
-$string['deliveryconfigurationunavailable'] = 'Der Kurszugang ist nicht eingerichtet. Bitte kontaktiere die Website-Administration.';
-
 $string['delayminutes_help'] = 'Verzögere die Nachricht zum Kurszugang um 0 bis 1440 Minuten. Die Kundennachricht bleibt erforderlich.';

@@ -17,7 +17,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_storefront';
-$plugin->version = 2026010120;
+$plugin->version = 2026010121;
 $plugin->requires = 2024100700; // Moodle 4.5.
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '0.10.11-beta';
+$plugin->release = '0.10.12-beta';
